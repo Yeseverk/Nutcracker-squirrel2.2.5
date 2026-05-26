@@ -1,0 +1,21 @@
+# Visual Studio / MSBuild
+.vs/
+*.user
+*.suo
+*.ncb
+*.tlog
+*.idb
+*.pdb
+*.obj
+*.iobj
+*.ipdb
+*.ilk
+*.aps
+*.res
+*.pch
+*.lib
+*.exp
+Debug/
+Release/
+nutcracker/Debug/
+nutcracker/Release/
